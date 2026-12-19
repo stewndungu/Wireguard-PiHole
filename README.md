@@ -28,3 +28,15 @@ Hey! So I did this project on a bent & screen busted laptop from a relative. Her
   ** To be fair you can google it, but a base foundation helps alot **
 
 ## Steps
+
+#### Boot OS
+
+#### Docker
+
+#### Login in to PiHole
+
+##### Get sites to block
+
+#### Generate Peer conf for your travel router
+
+##### Connect to home network
